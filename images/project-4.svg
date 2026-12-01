@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Arial,sans-serif"><rect width="800" height="500" fill="#1B1230"/><text x="40" y="60" fill="#fff" font-size="28" font-weight="700">Lens &amp; Light</text>
+<rect x="40" y="90" width="230" height="260" rx="10" fill="#8E4EC6"/><circle cx="155" cy="190" r="40" fill="#F7C873"/><path d="M40 350V280l80-50 70 40 80-60v140z" fill="#4B2A78"/>
+<rect x="290" y="90" width="230" height="150" rx="10" fill="#3FA7D6"/><path d="M290 240v-50l70-40 60 30 100-50v110z" fill="#1E6F99"/>
+<rect x="290" y="260" width="230" height="170" rx="10" fill="#E76F51"/><circle cx="405" cy="345" r="50" fill="#F4A259"/><circle cx="405" cy="345" r="26" fill="#1B1230"/>
+<rect x="540" y="90" width="220" height="170" rx="10" fill="#59C9A5"/><path d="M540 260v-60l60-40 70 50 90-60v110z" fill="#2E8B6F"/>
+<rect x="540" y="280" width="220" height="150" rx="10" fill="#F7C873"/><path d="M540 430v-60l50-30 60 40 110-50v100z" fill="#C9892B"/>
+<rect x="40" y="370" width="230" height="60" rx="10" fill="#fff" opacity=".12"/></svg>

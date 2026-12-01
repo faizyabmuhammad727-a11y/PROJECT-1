@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>my name is faizyab khan  | Web Developer</title>
+  <meta name="description" content="Portfolio of Your Name, web developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">my name is faizyab khan</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#projects">projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>I build fast, clear websites app for people who need them to work. my name is faizyab i am student</h1>
+      <p>Web developer focused on HTML, CSS and JavaScript. Currently open to freelance and full-time another roles i create a website.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#projects">See my projects today last time</a>
+        <a class="btn btn-ghost" href="#contact">Contact me yep</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <img src="images/profile.svg" alt="Portrait of Your Name" width="240" height="240">
+      <div>
+        <h2>About yourss</h2>
+        <p>Write two or three sentences here: who you are, what you build, and what you care about khan. Mention where you are based and what kind of work you want next.</p>
+        <p><a href="resume.pdf" download>Download my resume page</a></p>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>skill</h2>
+      <div class="filters" role="group" aria-label="Filter projects"></div>
+      <div class="grid" id="project-grid"></div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive design</li><li>Git and GitHub</li><li>Accessibility</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form id="contact-form" class="form">
+        <label>Name <input name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="form-note" id="form-note" role="status"></p>
+      </form>
+      <p class="links">
+        <a href="https://github.com/yourname">GitHub</a>
+        <a href="https://linkedin.com/in/yourname">LinkedIn</a>
+        <a href="mailto:you@example.com">you@example.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">&copy; <span id="year"></span> Your Name</footer>
+
+  <dialog id="modal" class="modal" aria-labelledby="modal-title">
+    <button class="modal-close" aria-label="Close">&times;</button>
+    <img id="modal-img" alt="">
+    <h3 id="modal-title"></h3>
+    <p id="modal-desc"></p>
+    <ul id="modal-tags" class="tags"></ul>
+    <p class="modal-links"><a id="modal-live" href="#">View live site</a> <a id="modal-code" href="#">View code</a></p>
+  </dialog>
+
+  <script src="js/projects.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
